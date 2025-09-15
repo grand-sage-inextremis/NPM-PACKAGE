@@ -1,0 +1,30 @@
+{
+	"name": "@inextremis/NPM-PACKAGE",
+	"version": "0.1.0",
+	"description": "This project is a npm package.",
+	"author": "Grand Sage InExtremis <grand.sage.inextremis@gmail.com>",
+	"license": "MIT",
+	"type": "module",
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.js",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"require": "./dist/index.cjs",
+			"import": "./dist/index.js",
+			"default": "./dist/index.cjs"
+		}
+	},
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"homepage": "https://github.com/grand-sage-inextremis/NPM-PACKAGE#readme",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/grand-sage-inextremis/NPM-PACKAGE.git"
+	},
+	"bugs": {
+		"url": "https://github.com/grand-sage-inextremis/NPM-PACKAGE/issues"
+	}
+}
